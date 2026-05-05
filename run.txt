@@ -1,0 +1,9 @@
+To delete
+docker rm -f traffic-bot-run
+
+To Run
+docker build -t traffic-bot-test ./
+docker run -d --restart always --name traffic-bot-run traffic-bot-test
+
+For logs
+docker logs -f traffic-bot-run
